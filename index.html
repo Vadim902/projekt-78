@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mnożenie</title>
+</head>
+<body>
+    <div id="iloczyn"></div>
+    <input type="number" id="numdwa">
+    <input type="number" id="num">
+    <input type="submit" value="Kliknij" onclick="sprawdz()">
+    <script>
+        function sprawdz(){
+            let liczba = document.getElementById("num").value;
+            let liczba2 = document.getElementById("numdwa").value;
+            let wynik = liczba * liczba2;
+            document.getElementById("iloczyn").innerHTML= wynik;
+        }
+    </script>
+    
+</body>
+</html>
